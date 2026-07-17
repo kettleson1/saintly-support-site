@@ -29,6 +29,7 @@
   <nav>
     <a href="index.html">Support</a>
     <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
   </nav>
 </header>
 
@@ -38,39 +39,39 @@
   <p>This Privacy Policy describes how the Saintly app ("Saintly," "we," "us," or "our") collects, uses, and protects your information. We are committed to your privacy and handle your data with care.</p>
 
   <h2>1. Information We Collect</h2>
-  <p><strong>Voice Input.</strong> When you speak a question in the app, your speech is transcribed to text on your device using your phone's built-in speech recognition. This text is sent to our secure server to generate a response. We do not record or store audio files.</p>
-  <p><strong>Prayer History.</strong> Conversations are saved locally on your device using your phone's storage (AsyncStorage). This data never leaves your device and is not sent to our servers.</p>
-  <p><strong>Subscription Information.</strong> Purchases are processed through Apple's App Store and managed by RevenueCat. We receive only your subscription status (active or inactive) — not your payment details, name, or Apple ID. RevenueCat's privacy policy is available at <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a>.</p>
-  <p><strong>Usage Logs.</strong> Our server logs anonymised records of conversations (question text and response text) to AWS CloudWatch for debugging and service improvement. These logs do not include your name, device ID, or any other personal identifier. Logs are retained for 30 days and then automatically deleted.</p>
+  <p><strong>Voice Input.</strong> In Live Voice mode, microphone audio is transmitted directly to OpenAI over an encrypted WebRTC connection using a short-lived credential issued by our backend. In standard voice mode, your device converts speech to text and sends the text to our secure server. We do not intentionally create or retain microphone audio recordings.</p>
+  <p><strong>Conversation Content.</strong> Conversation text is processed by our backend and OpenAI to generate a response. Recent conversation history may also be saved locally on your device so you can return to it.</p>
+  <p><strong>Subscription Information.</strong> Purchases are processed through Apple's App Store and managed by RevenueCat. RevenueCat processes an app-user identifier and subscription status for purchase functionality. We do not receive your payment-card details. RevenueCat's privacy policy is available at <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a>.</p>
+  <p><strong>Diagnostics.</strong> Our AWS-hosted backend may record limited request status, timestamps, and truncated service logs for security, debugging, and reliability. These logs are not used for advertising or tracking.</p>
 
   <h2>2. Information We Do Not Collect</h2>
   <ul>
     <li>We do not collect your name, email address, or any account information.</li>
     <li>We do not collect your location.</li>
-    <li>We do not store audio recordings of your voice.</li>
+    <li>We do not intentionally retain audio recordings of your voice.</li>
     <li>We do not use advertising networks or sell your data to third parties.</li>
     <li>We do not use tracking pixels, third-party analytics, or behavioural profiling tools.</li>
   </ul>
 
   <h2>3. How We Use Your Information</h2>
-  <p>The text of your voice input is used solely to generate a response from the saint companion and is not used for any other purpose. Anonymous server logs are used only to monitor service health and fix bugs.</p>
+  <p>Voice audio or conversation text is used to provide the requested AI response. Subscription identifiers are used to unlock purchased features. Limited diagnostics are used to protect, monitor, and improve service reliability.</p>
 
   <h2>4. Third-Party Services</h2>
   <p>Saintly uses the following third-party services:</p>
   <ul>
-    <li><strong>OpenAI</strong> — Generates the saint's responses and text-to-speech audio. Your question text is sent to OpenAI's API. OpenAI's privacy policy: <a href="https://openai.com/privacy" target="_blank">openai.com/privacy</a>.</li>
+    <li><strong>OpenAI</strong> — Generates responses and voice audio. Depending on the selected voice mode, microphone audio or conversation text is sent to OpenAI. OpenAI's privacy policy: <a href="https://openai.com/privacy" target="_blank">openai.com/privacy</a>.</li>
     <li><strong>RevenueCat</strong> — Manages in-app subscriptions. RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a>.</li>
     <li><strong>Amazon Web Services (AWS)</strong> — Hosts our server and stores anonymous logs. AWS privacy policy: <a href="https://aws.amazon.com/privacy" target="_blank">aws.amazon.com/privacy</a>.</li>
   </ul>
 
   <h2>5. Children's Privacy</h2>
-  <p>Saintly is rated 4+ and designed to be family-friendly. We do not knowingly collect personal information from children under 13. The app does not require account creation or any personal information to use.</p>
+  <p>Saintly companion apps are not directed to children under 13. Please refer to the age rating shown on the App Store for each app. The apps do not require account creation.</p>
 
   <h2>6. Data Security</h2>
   <p>All communication between the app and our server is encrypted via HTTPS. Prayer history stored on your device is protected by your device's built-in security. We do not store personal data on our servers.</p>
 
   <h2>7. Your Rights</h2>
-  <p>Since we do not collect personally identifiable information, there is no personal profile to access, correct, or delete. Your local prayer history can be cleared at any time by deleting and reinstalling the app.</p>
+  <p>The apps do not create a named user profile. Local conversation history can be cleared in the app where available or by deleting the app. Privacy questions and requests may be sent to the contact address below.</p>
 
   <h2>8. Changes to This Policy</h2>
   <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. Continued use of the app after changes constitutes acceptance of the revised policy.</p>
@@ -83,6 +84,7 @@
 <footer>
   &copy; 2026 Jim Kettleson. All rights reserved. &nbsp;|&nbsp;
   <a href="index.html">Support</a>
+  &nbsp;|&nbsp; <a href="terms.html">Terms of Use</a>
 </footer>
 
 </body>
